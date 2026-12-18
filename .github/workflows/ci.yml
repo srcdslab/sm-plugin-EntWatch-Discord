@@ -35,8 +35,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p addons/sourcemod/scripting/include deps
-          git clone --depth=1 https://github.com/srcdslab/sm-plugin-EntWatch.git deps/entwatch
-          cp -R deps/entwatch/addons/sourcemod/scripting/include/* addons/sourcemod/scripting/include/
+          # EntWatch.inc is kept in this repository: srcdslab/sm-plugin-EntWatch is archived.
           git clone --depth=1 https://github.com/srcdslab/sm-plugin-RelayHelper.git deps/relayhelper
           cp -R deps/relayhelper/addons/sourcemod/scripting/include/* addons/sourcemod/scripting/include/
           git clone --depth=1 https://github.com/srcdslab/sm-plugin-DiscordWebhookAPI.git deps/discordwebhookapi
