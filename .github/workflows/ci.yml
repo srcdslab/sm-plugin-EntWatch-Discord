@@ -35,19 +35,19 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p addons/sourcemod/scripting/include deps
-          git clone --depth=1 https://github.com/srcdslab/sm-plugin-EntWatch.git deps/entwatch
-          cp -R deps/entwatch/addons/sourcemod/scripting/include/* addons/sourcemod/scripting/include/
-          git clone --depth=1 https://github.com/srcdslab/sm-plugin-RelayHelper.git deps/relayhelper
-          cp -R deps/relayhelper/addons/sourcemod/scripting/include/* addons/sourcemod/scripting/include/
+          git clone --depth=1 https://github.com/srcdslab/sm-plugin-entwatch-4.git deps/entwatch4
+          cp -R deps/entwatch4/addons/sourcemod/scripting/include/* addons/sourcemod/scripting/include/
           git clone --depth=1 https://github.com/srcdslab/sm-plugin-DiscordWebhookAPI.git deps/discordwebhookapi
           cp -R deps/discordwebhookapi/include/* addons/sourcemod/scripting/include/
+          git clone --depth=1 https://github.com/srcdslab/sm-plugin-Extended-Discord.git deps/extendeddiscord
+          cp -R deps/extendeddiscord/addons/sourcemod/scripting/include/* addons/sourcemod/scripting/include/
 
       - name: Build sourcemod plugin
         working-directory: addons/sourcemod/scripting
         run: |
           set -euo pipefail
           mkdir -p ../plugins
-          spcomp -i include -o ../plugins/EntWatch_Discord.smx EntWatch_Discord.sp
+          spcomp -i include -o ../plugins/entWatch_discord.smx entWatch_discord.sp
 
       - name: Create package
         run: |
