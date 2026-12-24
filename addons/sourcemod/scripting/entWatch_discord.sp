@@ -132,7 +132,7 @@ public Plugin myinfo =
 	name        = "[entWatch] Discord",
 	author      = ".Rushaway",
 	description = "Relays entWatch-4 item and admin activity to Discord webhooks.",
-	version     = "1.3.1",
+	version     = "1.3.2",
 	url         = "https://github.com/srcdslab/sm-plugin-EntWatch-Discord"
 };
 
